@@ -45,7 +45,10 @@ MindForge-main/
 │   ├── README.md                     # Prompt library overview and runtime notes
 │   ├── question-generation.md        # Interview question generation prompt template
 │   ├── answer-evaluation.md          # 10-point rubric JSON evaluation prompt template
-│   └── coaching-and-followup.md      # Follow-up probing, STAR coaching, and study plan prompts
+│   ├── coaching-and-followup.md      # Follow-up probing, STAR coaching, and study plan prompts
+│   └── older-versions/               # Earlier v1 & v2 iterative prompt drafts and notes
+│       ├── question-generation-v1-v2.md
+│       └── answer-evaluation-v1-v2.md
 └── InterviewIQ-Combined/
     ├── backend/
     │   ├── ai_engine.py              # Gemini client, fallback model chain, fallback bank/evaluator

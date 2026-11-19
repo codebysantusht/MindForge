@@ -7,6 +7,8 @@ This directory documents and organizes the AI prompt templates used by **Intervi
 - [`question-generation.md`](./question-generation.md) — Role-, level-, and interview-type-specific question generation prompt used by `generate_question()`.
 - [`answer-evaluation.md`](./answer-evaluation.md) — Structured 10-point rubric evaluation prompt (returning strict JSON) used by `evaluate_answer()`.
 - [`coaching-and-followup.md`](./coaching-and-followup.md) — Reusable prompts for follow-up probing, STAR behavioral coaching, and post-session summaries.
+- [`older-versions/question-generation-v1-v2.md`](./older-versions/question-generation-v1-v2.md) — Earlier `v1` and `v2` question-generation prompt iterations and lessons learned.
+- [`older-versions/answer-evaluation-v1-v2.md`](./older-versions/answer-evaluation-v1-v2.md) — Earlier `v1` and `v2` answer-evaluation prompt iterations leading to the current JSON rubric.
 
 ## Runtime Notes
 
