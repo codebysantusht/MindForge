@@ -41,6 +41,11 @@ MindForge-main/
 ├── start-prototype.ps1               # Windows PowerShell launcher for backend + frontend
 ├── .gitignore
 ├── README.md
+├── prompts/
+│   ├── README.md                     # Prompt library overview and runtime notes
+│   ├── question-generation.md        # Interview question generation prompt template
+│   ├── answer-evaluation.md          # 10-point rubric JSON evaluation prompt template
+│   └── coaching-and-followup.md      # Follow-up probing, STAR coaching, and study plan prompts
 └── InterviewIQ-Combined/
     ├── backend/
     │   ├── ai_engine.py              # Gemini client, fallback model chain, fallback bank/evaluator
