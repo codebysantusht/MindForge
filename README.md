@@ -41,6 +41,11 @@ MindForge-main/
 ├── start-prototype.ps1               # Windows PowerShell launcher for backend + frontend
 ├── .gitignore
 ├── README.md
+├── docs/
+│   ├── README.md                     # Documentation index
+│   ├── architecture.md               # System architecture, auth flow, and SQLite schema
+│   ├── api-reference.md              # Detailed REST API endpoint reference
+│   └── setup-and-deployment.md       # Local, Windows script, and Docker deployment guide
 ├── prompts/
 │   ├── README.md                     # Prompt library overview and runtime notes
 │   ├── question-generation.md        # Interview question generation prompt template
